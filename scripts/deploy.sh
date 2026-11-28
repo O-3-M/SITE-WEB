@@ -1,4 +1,6 @@
 #!/bin/bash
+# Stop the script if a command fails
+set -e
 
 # Move to the root directory of the project
 cd "$(dirname "$0")/.." || exit 1
@@ -23,3 +25,4 @@ else
     echo "Échec du déploiement"
     exit 1
 fi
+
