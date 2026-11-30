@@ -16,7 +16,8 @@ fi
 
 # Vérifier si le conteneur est démarré
 if ! docker ps --format '{{.Names}}' | grep -qx "$CONTAINER"; then
-    echo "Erreur : le conteneur '$CONTAINER' n'est pas démarré."
+    echo "Erreur : le conteneur '$CONTAINER' n'est pas démarré ou n'existe pas."
+    echo "Utilisation : ./scripts/stats.sh [nom_du_conteneur]"
     exit 1
 fi
 # Récupérer les logs d'accès Apache du conteneur
