@@ -8,6 +8,11 @@ echo "       STATISTIQUES DU SITE"
 echo "=================================="
 echo "Conteneur : $CONTAINER"
 echo "----------------------------------"
+# Vérifier que la commande Docker est disponible
+if ! command -v docker >/dev/null 2>&1; then
+    echo "Erreur : Docker n'est pas installé ou accessible."
+    exit 1
+fi
 
 # Vérifier si le conteneur est démarré
 if ! docker ps --format '{{.Names}}' | grep -qx "$CONTAINER"; then
