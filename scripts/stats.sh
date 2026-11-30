@@ -29,3 +29,7 @@ echo "Nombre d'erreurs 404 : $ERRORS"
 TOP_IP=$(printf '%s\n' "$LOGS" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -n 1)
 
 echo "Adresse IP la plus active : $TOP_IP"
+ # Trouver la page qui a reçu le plus de requêtes
+TOP_PAGE=$(printf '%s\n' "$LOGS" | cut -d' ' -f7 | sort | uniq -c | sort -rn | head -n 1)
+
+echo "Page la plus visitée : $TOP_PAGE"
