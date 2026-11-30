@@ -2,6 +2,12 @@
 
 # Récupérer le nom du conteneur (site par défaut)
 CONTAINER="${1:-site}"
+# Afficher le titre du rapport
+echo "=================================="
+echo "       STATISTIQUES DU SITE"
+echo "=================================="
+echo "Conteneur : $CONTAINER"
+echo "----------------------------------"
 
 # Vérifier si le conteneur est démarré
 if ! docker ps --format '{{.Names}}' | grep -qx "$CONTAINER"; then
@@ -34,8 +40,3 @@ TOP_PAGE=$(printf '%s\n' "$LOGS" | cut -d' ' -f7 | sort | uniq -c | sort -rn | h
 
 echo "Page la plus visitée : $TOP_PAGE"
 
-echo "=================================="
-echo "       STATISTIQUES DU SITE"
-echo "=================================="
-echo "Conteneur : $CONTAINER"
-echo "----------------------------------"
