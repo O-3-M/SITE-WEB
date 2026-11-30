@@ -10,4 +10,9 @@ if ! docker ps --format '{{.Names}}' | grep -qx "$CONTAINER"; then
 fi
 # Récupérer les logs d'accès Apache du conteneur
 LOGS=$(docker logs "$CONTAINER" 2>/dev/null | grep -E '^[0-9.]+ .*".*" [0-9]{3} ')
+# Vérifier si des visites sont enregistrées
+if [ -z "$LOGS" ]; then
+    echo "Aucune visite enregistrée."
+    exit 1
+fi
 
