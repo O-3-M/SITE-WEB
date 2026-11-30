@@ -25,3 +25,7 @@ echo "Nombre total de requêtes : $TOTAL"
 ERRORS=$(printf '%s\n' "$LOGS" | cut -d' ' -f9 | grep -c '^404$' || true)
 
 echo "Nombre d'erreurs 404 : $ERRORS"
+# Trouver l'adresse IP qui a effectué le plus de requêtes
+TOP_IP=$(printf '%s\n' "$LOGS" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -n 1)
+
+echo "Adresse IP la plus active : $TOP_IP"
