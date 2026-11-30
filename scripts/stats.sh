@@ -16,3 +16,7 @@ if [ -z "$LOGS" ]; then
     exit 1
 fi
 
+# Compter le nombre total de requêtes
+TOTAL=$(printf '%s\n' "$LOGS" | wc -l)
+
+echo "Nombre total de requêtes : $TOTAL"
