@@ -33,3 +33,9 @@ echo "Adresse IP la plus active : $TOP_IP"
 TOP_PAGE=$(printf '%s\n' "$LOGS" | cut -d' ' -f7 | sort | uniq -c | sort -rn | head -n 1)
 
 echo "Page la plus visitée : $TOP_PAGE"
+
+echo "=================================="
+echo "       STATISTIQUES DU SITE"
+echo "=================================="
+echo "Conteneur : $CONTAINER"
+echo "----------------------------------"
