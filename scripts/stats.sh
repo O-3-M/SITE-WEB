@@ -20,3 +20,8 @@ fi
 TOTAL=$(printf '%s\n' "$LOGS" | wc -l)
 
 echo "Nombre total de requêtes : $TOTAL"
+
+# Compter les réponses HTTP 404
+ERRORS=$(printf '%s\n' "$LOGS" | cut -d' ' -f9 | grep -c '^404$' || true)
+
+echo "Nombre d'erreurs 404 : $ERRORS"
