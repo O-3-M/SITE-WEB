@@ -13,7 +13,7 @@ body {
 header {
   text-align: center;
   padding: 50px 20px 35px;
-  background: linear-gradient(135deg, #1b2a49, #0f1724);
+  background: linear-gradient(135deg, #218d7f, #0f1724);
   border-bottom: 3px solid #2a6df4;
 }
 
@@ -40,7 +40,7 @@ main {
 }
 
 .membre {
-  --couleur: #2a6df4;
+  --couleur: #0d9e7f;
 
   background: #17223a;
   border-radius: 16px;
@@ -106,7 +106,7 @@ main {
 }
 
 .branche {
-  color: var(--couleur) !important;
+  color: var(--couleur);
   font-family: monospace;
   font-weight: bold;
 }
