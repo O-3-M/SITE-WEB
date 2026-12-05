@@ -8,7 +8,6 @@ membres.forEach(function (membre) {
 
   const cercle = membre.querySelector(".cercle");
 
-
   cercle.addEventListener("click", function () {
     membre.classList.toggle("ouvert");
     cercle.classList.toggle("actif");
