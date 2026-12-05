@@ -1,4 +1,4 @@
-//Donne à chaque membre sa couleur (lue dans data-color du HTML)
+// Donne à chaque membre sa couleur (lue dans data-color du HTML)
 const membres = document.querySelectorAll(".membre");
 const compteur = document.getElementById("compteur");
 let clics = 0;

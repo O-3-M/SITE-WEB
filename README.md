@@ -1,17 +1,12 @@
 # SITE-WEB
 
-<<<<<<< HEAD
-1-sid atmane mohamed;
-=======
-=======
 
-Orem  
+Orem
 
-mohamed oubraham 
+mohamed oubraham
 
 mohamed sd
 
 Falaye .
 
-=======
->>>>>>> main
+
