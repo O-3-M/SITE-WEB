@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Snake</h1>
+
+    <div class="stats">
+      <div>Score <b id="score">0</b></div>
+      <div>Best <b id="best">0</b></div>
+      <div>Fruit <b id="fruit">🍎 0/10</b></div>
+    </div>
+
+    <div class="frame">
+      <canvas id="board" width="400" height="400"></canvas>
+      <div class="overlay" id="overlay">
+        <h2 id="title">Ready?</h2>
+        <p id="text">
+          Eat the fruit. Avoid the bombs, the walls and your own tail.
+        </p>
+        <button id="btn">Start</button>
+      </div>
+    </div>
+
+    <p class="hint">Arrow keys or WASD to move. Swipe on a phone.</p>
+    <script src="script.js"></script>
+  </body>
+</html>
