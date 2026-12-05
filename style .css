@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f1724;
+  color: #e8eefc;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 50px 20px 35px;
+  background: linear-gradient(135deg, #218d7f, #0f1724);
+  border-bottom: 3px solid #2a6df4;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #9fb0d4;
+  margin-top: 10px;
+}
+
+/* MEMBRES */
+main {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.membre {
+  --couleur: #0d9e7f;
+
+  background: #17223a;
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+
+  border-top: 6px solid var(--couleur);
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.membre:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* CERCLES */
+.cercle {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 18px;
+
+  border-radius: 50%;
+  background: var(--couleur);
+  color: white;
+
+  font-size: 1.5rem;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  user-select: none;
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.cercle:hover {
+  transform: scale(1.12) rotate(8deg);
+}
+
+.cercle.actif {
+  box-shadow:
+    0 0 0 6px rgba(255, 255, 255, 0.2),
+    0 0 25px var(--couleur);
+}
+
+/* TEXTES */
+.membre h2 {
+  margin: 10px 0;
+  font-size: 1.3rem;
+}
+
+.membre p {
+  color: #b8c5e3;
+  margin: 8px 0;
+}
+
+.branche {
+  color: var(--couleur);
+  font-family: monospace;
+  font-weight: bold;
+}
+
+/* INFORMATIONS CACHEES */
+.info {
+  display: none;
+  line-height: 1.6;
+}
+
+.membre.ouvert .info {
+  display: block;
+}
+
+/* LIENS GITHUB */
+.membre a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 16px;
+
+  background: var(--couleur);
+  color: white;
+
+  border-radius: 8px;
+  text-decoration: none;
+
+  transition: opacity 0.3s;
+}
+
+.membre a:hover {
+  opacity: 0.8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #7d8db0;
+  border-top: 1px solid #26324f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}
