@@ -19,10 +19,15 @@ docker rm -f site 2>/dev/null || true
 docker run -d --name site -p 8081:80 projet-final
 
 
-# Check if the website responds on port 8081
-if curl -fsS --retry 5 --retry-connrefused --retry-delay 1 http://localhost:8081 >/dev/null; then
-    echo "Déploiement réussi"
-else
-    echo "Échec du déploiement"
-    exit 1
-fi
+# Wait until the website responds on port 8081
+for i in {1..15}; do
+    if curl -fsS http://localhost:8081 >/dev/null; then
+        echo "Déploiement réussi"
+        exit 0
+    fi
+    sleep 1
+done
+
+# Display an error if the website does not respond
+echo "Échec du déploiement"
+exit 1
